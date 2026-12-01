@@ -12,4 +12,5 @@ permalink: /members/
 ## Students
 
 - 松尾直樹 Matsuo Naoki (B4)
+- Debabrata Mandal (Visiting Research Student, JST LOTUS Programme; Indian Institute of Technology Roorkee)
 
