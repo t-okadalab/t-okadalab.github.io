@@ -119,7 +119,7 @@ layout: home
     News
   </div>
   <ul id="news-list" style="font-size:1rem; line-height:1.7; margin:0; padding-left:1.2rem;">
-    <li><span style="opacity:0.6;">2026.12.03</span>　システム制御情報学会誌 70巻12号に解説記事「生化学反応システムの力学的性質をネットワーク構造から決定する」を寄稿しました。</li>
+    <li><span style="opacity:0.6;">2026.12.03</span>　Contributed a review article "生化学反応システムの力学的性質をネットワーク構造から決定する" to the journal of システム制御情報学会 (Vol. 70, No. 12).</li>
     <li><span style="opacity:0.6;">2026.12.01</span>　Debabrata Mandal (visiting research student under the JST <a href="https://www.jst.go.jp/program/india/en/" target="_blank">LOTUS Programme</a>, <strong>Indian Institute of Technology Roorkee</strong>) has joined our lab.</li>
     <li><span style="opacity:0.6;">2026.10.23</span>　A patent for a metabolic network processing system and method, developed in collaboration with <a href="https://www.hitachi.com/en/" target="_blank">Hitachi, Ltd.</a>, was registered (Japanese Patent No. 7944019).</li>
     <li><span style="opacity:0.6;">2026.10.15</span>　Selected for the JST <a href="https://www.jst.go.jp/program/india/en/" target="_blank">LOTUS Programme</a> (student: Debabrata Mandal; supervisor: Sourav Kumar Sasmal).</li>
