@@ -31,6 +31,7 @@ body::before {
   background-image: url('/assets/images/math-bg.svg');
   background-size: 1100px 700px;
   background-repeat: repeat;
+  opacity: 0.4;
   pointer-events: none;
   z-index: 0;
 }
