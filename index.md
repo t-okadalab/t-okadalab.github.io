@@ -48,36 +48,38 @@ layout: home
 </div>
 
 <p style="font-size:1.05rem; margin-top:0.75rem; max-width: 56rem;" class="en-only">
-  We study biological physics—how simple, predictive laws emerge from messy microscopic interactions.
-  Our lab develops theory and inference tools for evolutionary and networked biological systems, from biochemical reaction networks to viral and population dynamics.
+  Our lab uses ideas from mathematics and physics to uncover the laws behind living phenomena. Many properties of life cannot be understood by studying molecules or cells one at a time, because they emerge from the interactions among many components. Single-cell measurements, omics, pathogen genome surveillance, and recordings of brain activity are now rapidly producing data on how living systems change over time. There is a strong need for theory that reveals the mechanisms behind these data and turns them into testable predictions.
+</p>
+<p style="font-size:1.05rem; margin-top:0.75rem; max-width: 56rem;" class="en-only">
+  We study systems such as biochemical reaction networks, viral evolution and epidemic spread, microbial communities, and neural networks. Combining stochastic processes, statistical physics, information theory, and machine learning, we build mathematical models and data-analysis methods, and move back and forth between theory and data to find principles shared across different systems. We apply these principles to predicting and controlling biological dynamics.
 </p>
 <p style="font-size:1.05rem; margin-top:0.75rem; max-width: 56rem;" class="ja-only">
-  シングルセル計測やオミクス、病原体ゲノム監視、脳活動計測など、生命システムの動態データが急速に蓄積しています。こうした状況で、観測をメカニズム理解へ翻訳し、検証可能な予測や介入へつなぐ理論が強く求められています。
+  当研究室では、数理と物理の考え方を使って、生命現象の背後にある法則を解き明かす理論研究を行っています。生命の性質の多くは、分子や細胞を一つひとつ調べるだけではわかりません。たくさんの要素が互いに影響し合うなかで、全体としての振る舞いが生まれるからです。近年、シングルセル計測やオミクス解析、病原体ゲノムの監視、脳活動の計測などによって、生命の動きをとらえたデータが急速に増えています。こうしたデータの背後にある仕組みを読み解き、検証できる予測へとつなげる理論が、いま強く求められています。
 </p>
 <p style="font-size:1.05rem; margin-top:0.75rem; max-width: 56rem;" class="ja-only">
-  生命システムは要素を個別に調べるだけでは不十分で、相互作用から全体として普遍的な法則が立ち現れます。分子反応ネットワーク、微生物群集の相互作用、ウイルス進化と感染拡大、神経ネットワークといったさまざまなシステムを対象に、確率過程・統計物理・情報理論・機械学習を駆使した数理モデルと推定手法を開発し、データと理論を往復して普遍原理を抽出します。また、得られた原理をもとに生命動態の予測・制御の指針へ展開し、実験・観測とも連携して検証します。
+  研究の対象は、生化学反応ネットワーク、ウイルスの進化と感染拡大、微生物群集、神経ネットワークなどです。確率過程や統計物理、情報理論、機械学習を組み合わせて数理モデルやデータ解析の手法をつくり、理論とデータを行き来しながら、さまざまな系に共通する原理を探っています。得られた原理は生命現象の予測や制御に生かし、実験・観測の研究者と協力して検証しています。
 </p>
 
 <div class="research-themes en-only">
   <strong>Research themes</strong>
   <ul>
-    <li><strong>Evolutionary dynamics:</strong> genetic drift with extreme reproductive variability; phylodynamics from time series</li>
-    <li><strong>Reaction networks:</strong> connectivity, robustness, and multistability in biochemical systems</li>
-    <li><strong>Information &amp; control:</strong> information flow and interpretable theory for stochastic control networks</li>
+    <li><strong>Evolutionary dynamics:</strong> genetic drift in populations with highly variable offspring numbers; inferring phylodynamics from time-series data</li>
+    <li><strong>Reaction networks:</strong> theory for reading the robustness and multistability of biochemical reaction systems from their network structure</li>
+    <li><strong>Information &amp; control:</strong> information flow in noisy control networks, and theory that makes their behavior intuitive to understand</li>
   </ul>
 </div>
 <div class="research-themes ja-only">
   <strong>研究テーマ</strong>
   <ul>
-    <li><strong>進化ダイナミクス：</strong>極端な繁殖変動を伴う遺伝的浮動・時系列データからの系統動態</li>
-    <li><strong>反応ネットワーク：</strong>生化学システムの連結性・頑健性・多安定性</li>
-    <li><strong>情報と制御：</strong>確率的制御ネットワークにおける情報流と解釈可能な理論</li>
+    <li><strong>進化ダイナミクス：</strong>子孫数が大きくばらつく集団での遺伝的浮動、時系列データを用いた系統動態の推定</li>
+    <li><strong>反応ネットワーク：</strong>ネットワークの構造から、生化学反応システムの頑健性や多安定性を読み解く理論</li>
+    <li><strong>情報と制御：</strong>ゆらぎを含む制御ネットワークを流れる情報と、その振る舞いを直感的に理解できる理論</li>
   </ul>
 </div>
 
   <p style="margin-top:0.7rem; max-width:56rem; font-size:1rem;">
-    <span class="en-only">We welcome inquiries from prospective students, postdocs, and anyone interested in collaboration — feel free to <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</span>
-    <span class="ja-only">学生さん・ポスドク・共同研究など、どなたでもお気軽に<a href="{{ '/contact/' | relative_url }}">ご連絡ください</a>。</span>
+    <span class="en-only">Students, postdocs, and anyone interested in collaboration are welcome to <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</span>
+    <span class="ja-only">学生さん、ポスドクの方、共同研究に関心のある方、お気軽に<a href="{{ '/contact/' | relative_url }}">ご連絡ください</a>。</span>
   </p>
 
   <!-- Quick links / CTAs -->
