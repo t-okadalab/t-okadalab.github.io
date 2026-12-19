@@ -84,38 +84,6 @@ layout: home
     <span class="ja-only">学生さん、ポスドクの方、共同研究に関心のある方、お気軽に<a href="{{ '/contact/' | relative_url }}">ご連絡ください</a>。</span>
   </p>
 
-  <!-- Quick links / CTAs -->
-  <p class="quick-links">
-    <a href="{{ '/research/' | relative_url }}"
-       class="quick-link">
-      <span class="en-only">Research</span><span class="ja-only">研究概要</span> ↗
-    </a>
-    <a href="{{ '/publications/' | relative_url }}"
-       class="quick-link">
-      <span class="en-only">Publications</span><span class="ja-only">論文</span> ↗
-    </a>
-    <a href="{{ '/members/' | relative_url }}"
-       class="quick-link">
-      <span class="en-only">Members</span><span class="ja-only">メンバー</span> ↗
-    </a>
-    <a href="{{ '/publications/#talks' | relative_url }}"
-       class="quick-link">
-      <span class="en-only">Talks</span><span class="ja-only">講演</span> ↗
-    </a>
-    <a href="{{ '/teaching/' | relative_url }}"
-       class="quick-link">
-      <span class="en-only">Teaching</span><span class="ja-only">Teaching</span> ↗
-    </a>
-    <a href="{{ '/cv/' | relative_url }}"
-       class="quick-link">
-      CV ↗
-    </a>
-    <a href="{{ '/contact/' | relative_url }}"
-       class="quick-link">
-      <span class="en-only">Contact</span><span class="ja-only">連絡先</span> ↗
-    </a>
-  </p>
-
 <hr style="margin:1.0rem 0 1.0rem 0;">
 
 <div style="max-width: 56rem; margin-bottom: 1.2rem;">
