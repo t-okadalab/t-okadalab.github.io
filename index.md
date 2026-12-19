@@ -7,7 +7,7 @@ layout: home
     <div class="home-brand-copy">
       <div class="home-affiliation">
         <span class="en-only"><a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences" target="_blank">Graduate School of Integrated Sciences for Life, Hiroshima University, Japan</a></span>
-        <span class="ja-only"><a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences" target="_blank">広島大学　大学院統合生命科学研究科<br>数理生命科学プログラム</a></span>
+        <span class="ja-only"><a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences" target="_blank"><span class="aff-part">広島大学大学院統合生命科学研究科</span>　<span class="aff-part">数理生命科学プログラム</span></a></span>
       </div>
       <h1 class="home-title">
         <span class="en-only">Theoretical Biology Lab</span>
