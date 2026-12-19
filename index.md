@@ -98,9 +98,9 @@ layout: home
        class="quick-link">
       <span class="en-only">Members</span><span class="ja-only">メンバー</span> ↗
     </a>
-    <a href="{{ '/talks/' | relative_url }}"
+    <a href="{{ '/publications/#talks' | relative_url }}"
        class="quick-link">
-      <span class="en-only">Talks</span><span class="ja-only">Talks</span> ↗
+      <span class="en-only">Talks</span><span class="ja-only">講演</span> ↗
     </a>
     <a href="{{ '/teaching/' | relative_url }}"
        class="quick-link">
