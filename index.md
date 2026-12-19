@@ -79,6 +79,28 @@ layout: home
   </ul>
 </div>
 
+<div class="funding" id="funding">
+  <strong><span class="en-only">Funding &amp; Support</span><span class="ja-only">研究支援</span></strong>
+  <div class="funding-grid">
+    <a class="funding-card" href="https://www.jst.go.jp/kisoken/presto/" target="_blank" rel="noopener">
+      <span class="funding-logo"><img src="{{ '/assets/images/support/presto.png' | relative_url }}" alt="JST PRESTO (さきがけ)" loading="lazy"></span>
+      <span class="funding-name"><span class="en-only">JST PRESTO</span><span class="ja-only">JST さきがけ</span></span>
+    </a>
+    <a class="funding-card" href="https://www.jsps.go.jp/j-grantsinaid/" target="_blank" rel="noopener">
+      <span class="funding-logo"><img src="{{ '/assets/images/support/kakenhi_crop.png' | relative_url }}" alt="JSPS KAKENHI (科研費)" loading="lazy"></span>
+      <span class="funding-name"><span class="en-only">JSPS KAKENHI</span><span class="ja-only">JSPS 科研費</span></span>
+    </a>
+    <a class="funding-card" href="https://www.jst.go.jp/program/india/en/" target="_blank" rel="noopener">
+      <span class="funding-logo"><img src="{{ '/assets/images/support/lotus.png' | relative_url }}" alt="JST LOTUS Programme" loading="lazy"></span>
+      <span class="funding-name">JST LOTUS Programme</span>
+    </a>
+    <a class="funding-card" href="https://ithems.riken.jp/en" target="_blank" rel="noopener">
+      <span class="funding-logo"><img src="{{ '/assets/images/support/riken.png' | relative_url }}" alt="RIKEN iTHEMS" loading="lazy"></span>
+      <span class="funding-name"><span class="en-only">RIKEN iTHEMS <span class="funding-unit">(Visiting Researcher)</span></span><span class="ja-only">理研 iTHEMS<span class="funding-unit">（客員研究員）</span></span></span>
+    </a>
+  </div>
+</div>
+
   <p style="margin-top:0.7rem; max-width:56rem; font-size:1rem;">
     <span class="en-only">Students, postdocs, and anyone interested in collaboration are welcome to <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</span>
     <span class="ja-only">学生さん、ポスドクの方、共同研究に関心のある方、お気軽に<a href="{{ '/contact/' | relative_url }}">ご連絡ください</a>。</span>

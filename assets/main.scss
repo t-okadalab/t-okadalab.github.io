@@ -93,20 +93,19 @@ html { scroll-padding-top: 90px; }
   background: #f6f5ef;
   border-top: 1px solid #e4dfd1;
 }
-.site-footer--with-logos { background: #ffffff; }
-.footer-heading-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 15px; }
-.footer-heading-row .footer-heading { margin: 0; }
-.footer-logos { display: grid; grid-template-columns: repeat(3, 120px); gap: 16px; }
-.footer-logo-link { display: block; min-width: 0; }
-.footer-logo-link:focus-visible { outline: 2px solid #254d72; outline-offset: 3px; }
-.footer-logo-frame { display: flex; align-items: center; justify-content: center; width: 100%; height: 68px; overflow: hidden; }
-.footer-logo-frame img { display: block; width: 100px; height: auto; max-width: 100%; flex-shrink: 0; }
-/* Account for the white margin in the supplied KAKENHI image. */
-.footer-logo-kakenhi img { width: 150%; max-width: none; transform: translateX(-3%); }
-.footer-logo-presto img { width: 114px; }
+
+/* ── Funding & support (top page) ── */
+.funding { margin: 26px 0; max-width: 56rem; font-size: 14px; }
+.funding > strong { color: #163952; font-size: 16px; }
+.funding-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 15px; }
+.funding-card, .funding-card:visited { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 12px 12px; background: #ffffff; border: 1px solid #e4dfd1; border-radius: 8px; text-align: center; text-decoration: none; color: #4d6375; font-size: 12.5px; line-height: 1.5; transition: border-color .15s, box-shadow .15s; }
+.funding-card:hover { border-color: #d7b668; box-shadow: 0 2px 8px rgba(16, 45, 73, 0.08); color: #163952; text-decoration: none; }
+.funding-card:focus-visible { outline: 2px solid #254d72; outline-offset: 3px; }
+.funding-logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 52px; }
+.funding-logo img { display: block; max-width: 100%; max-height: 52px; width: auto; height: auto; }
+.funding-unit { display: inline-block; }
 @media (max-width: 600px) {
-  .footer-heading-row { flex-wrap: wrap; gap: 12px; }
-  .footer-logos { width: 100%; max-width: 392px; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .funding-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 }
 
 /* ── Links ── */
