@@ -43,11 +43,17 @@ body::before {
 
 /* ── Header ── */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   background: #102d49;
   border: 0;
   border-bottom: 3px solid #d7b668;
   box-shadow: none;
 }
+
+/* Keep in-page jumps (e.g. #talks) clear of the sticky header */
+html { scroll-padding-top: 90px; }
 
 .site-title {
   font-size: 1.75rem;
