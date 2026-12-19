@@ -16,6 +16,24 @@ layout: home
     </div>
     <img class="home-university-mark" src="{{ '/assets/images/hiroshima_mark.png' | relative_url }}" alt="Hiroshima University">
   </div>
+  <div class="home-figure">
+    <img src="{{ '/assets/images/haplotypes_v2.jpg' | relative_url }}"
+         alt="Haplotype-frequency dynamics of seasonal influenza virus"
+         style="display:block; width:100%; height:auto;">
+    <div style="
+        position:absolute; right:10px; bottom:10px;
+        font-size:0.5rem;
+        font-style:italic;
+        color:rgba(255,255,255,0.92);
+        background:rgba(0,0,0,0.28);
+        padding:4px 7px;
+        border-radius:10px;
+        line-height:1.15;
+        pointer-events:none;
+      ">
+      Seasonal influenza virus
+    </div>
+  </div>
   <div class="home-profile">
     <div>
       <div class="home-profile-name"><span class="ja-only">岡田　崇　</span>Takashi Okada</div>
@@ -24,26 +42,10 @@ layout: home
         <span class="ja-only">（<a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences">広島大学</a>・PI・准教授 / 理研iTHEMS・<a href="https://ithems.riken.jp/en/members/takashi-okada">客員研究員</a>）</span>
       </div>
     </div>
-    <a class="home-cv-link" href="{{ '/cv/' | relative_url }}">CV <span aria-hidden="true">↗</span></a>
-  </div>
-</div>
-
-<div class="home-figure">
-  <img src="{{ '/assets/images/haplotypes_v2.jpg' | relative_url }}"
-       alt="Haplotype-frequency dynamics of seasonal influenza virus"
-       style="display:block; width:100%; height:auto;">
-  <div style="
-      position:absolute; right:10px; bottom:10px;
-      font-size:0.5rem;
-      font-style:italic;
-      color:rgba(255,255,255,0.92);
-      background:rgba(0,0,0,0.28);
-      padding:4px 7px;
-      border-radius:10px;
-      line-height:1.15;
-      pointer-events:none;
-    ">
-    Seasonal influenza virus
+    <div class="home-profile-links">
+      <a class="home-cv-link" href="https://scholar.google.com/citations?hl=en&amp;user=OmVWsEsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
+      <a class="home-cv-link" href="{{ '/cv/' | relative_url }}">CV <span aria-hidden="true">↗</span></a>
+    </div>
   </div>
 </div>
 
