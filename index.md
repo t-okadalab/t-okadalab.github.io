@@ -62,49 +62,17 @@ layout: home
   研究の対象は、生化学反応ネットワーク、ウイルスの進化と感染拡大、微生物群集、神経ネットワークなどです。確率過程や統計物理、情報理論、機械学習を組み合わせて数理モデルやデータ解析の手法をつくり、理論とデータを行き来しながら、さまざまな系に共通する原理を探っています。得られた原理は生命現象の予測や制御に生かし、実験・観測の研究者と協力して検証しています。
 </p>
 
-<div class="research-themes en-only">
-  <strong>Research themes</strong>
-  <ul>
-    <li><strong>Evolutionary dynamics:</strong> genetic drift in populations with highly variable offspring numbers; inferring phylodynamics from time-series data</li>
-    <li><strong>Reaction networks:</strong> theory for reading the robustness and multistability of biochemical reaction systems from their network structure</li>
-    <li><strong>Information &amp; control:</strong> information flow in noisy control networks, and theory that makes their behavior intuitive to understand</li>
-  </ul>
-</div>
-<div class="research-themes ja-only">
-  <strong>研究テーマ</strong>
-  <ul>
-    <li><strong>進化ダイナミクス：</strong>子孫数が大きくばらつく集団での遺伝的浮動、時系列データを用いた系統動態の推定</li>
-    <li><strong>反応ネットワーク：</strong>ネットワークの構造から、生化学反応システムの頑健性や多安定性を読み解く理論</li>
-    <li><strong>情報と制御：</strong>ゆらぎを含む制御ネットワークを流れる情報と、その振る舞いを直感的に理解できる理論</li>
-  </ul>
-</div>
-
-<div class="funding" id="funding">
-  <strong><span class="en-only">Funding &amp; Support</span><span class="ja-only">研究支援</span></strong>
-  <div class="funding-grid">
-    <a class="funding-card" href="https://www.jst.go.jp/kisoken/presto/" target="_blank" rel="noopener">
-      <span class="funding-logo"><img src="{{ '/assets/images/support/presto.png' | relative_url }}" alt="JST PRESTO (さきがけ)" loading="lazy"></span>
-      <span class="funding-name"><span class="en-only">JST PRESTO</span><span class="ja-only">JST さきがけ</span></span>
-    </a>
-    <a class="funding-card" href="https://www.jsps.go.jp/j-grantsinaid/" target="_blank" rel="noopener">
-      <span class="funding-logo"><img src="{{ '/assets/images/support/kakenhi_crop.png' | relative_url }}" alt="JSPS KAKENHI (科研費)" loading="lazy"></span>
-      <span class="funding-name"><span class="en-only">JSPS KAKENHI</span><span class="ja-only">JSPS 科研費</span></span>
-    </a>
-    <a class="funding-card" href="https://www.jst.go.jp/program/india/en/" target="_blank" rel="noopener">
-      <span class="funding-logo"><img src="{{ '/assets/images/support/lotus.png' | relative_url }}" alt="JST LOTUS Programme" loading="lazy"></span>
-      <span class="funding-name">JST LOTUS Programme</span>
-    </a>
-    <a class="funding-card" href="https://ithems.riken.jp/en" target="_blank" rel="noopener">
-      <span class="funding-logo"><img src="{{ '/assets/images/support/riken.png' | relative_url }}" alt="RIKEN iTHEMS" loading="lazy"></span>
-      <span class="funding-name"><span class="en-only">RIKEN iTHEMS <span class="funding-unit">(Visiting Researcher)</span></span><span class="ja-only">理研 iTHEMS<span class="funding-unit">（客員研究員）</span></span></span>
-    </a>
-  </div>
-</div>
-
   <p style="margin-top:0.7rem; max-width:56rem; font-size:1rem;">
     <span class="en-only">Students, postdocs, and anyone interested in collaboration are welcome to <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</span>
     <span class="ja-only">学生さん、ポスドクの方、共同研究に関心のある方、お気軽に<a href="{{ '/contact/' | relative_url }}">ご連絡ください</a>。</span>
   </p>
+
+<div class="funding" id="funding">
+  <a class="funding-logo" href="https://www.jst.go.jp/kisoken/presto/" target="_blank" rel="noopener" title="JST さきがけ（PRESTO）"><img src="{{ '/assets/images/support/presto.png' | relative_url }}" alt="JST PRESTO (さきがけ)" loading="lazy"></a>
+  <a class="funding-logo" href="https://www.jsps.go.jp/j-grantsinaid/" target="_blank" rel="noopener" title="JSPS 科研費（KAKENHI）"><img src="{{ '/assets/images/support/kakenhi_crop.png' | relative_url }}" alt="JSPS KAKENHI (科研費)" loading="lazy"></a>
+  <a class="funding-logo" href="https://www.jst.go.jp/program/india/en/" target="_blank" rel="noopener" title="JST LOTUS Programme"><img src="{{ '/assets/images/support/lotus.png' | relative_url }}" alt="JST LOTUS Programme" loading="lazy"></a>
+  <a class="funding-logo" href="https://ithems.riken.jp/en" target="_blank" rel="noopener" title="RIKEN iTHEMS"><img src="{{ '/assets/images/support/riken.png' | relative_url }}" alt="RIKEN iTHEMS" loading="lazy"></a>
+</div>
 
 <hr style="margin:1.0rem 0 1.0rem 0;">
 
