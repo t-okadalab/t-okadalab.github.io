@@ -12,7 +12,7 @@ Lecture and study notes.
 - [Wright–Fisher dynamics](/assets/notes/WF_notes.pdf)
 - [Wright–Fisher dynamics (short version)](/assets/notes/wf_notes_short.pdf)
 - [Fitness landscapes](/assets/notes/fitness_landscape_notes.pdf)
-- [Thermodynamics and statistical mechanics for non-physicists](/assets/notes/thermo_statmech.pdf)
+- [Thermodynamics and statistical mechanics](/assets/notes/thermo_statmech.pdf)
 - [Introduction to chemical reaction networks](/assets/notes/crn_notes.pdf)
 - [Dynamic mode decomposition](/assets/notes/dmd_notes.pdf)
 - [Recurrent neural networks](/assets/notes/rnn_notes.pdf)
