@@ -57,7 +57,6 @@ for i in(0,1):
 if True:
     x0_=.5; c=fig.add_axes([.415,0.0722,.17,.022]); c.imshow(np.linspace(0,1,256)[None],aspect="auto",cmap=CM); c.axis("off")
     fig.text(.405,0.0833,"decrease",ha="right",va="center",fontsize=16,color="#1f3fae",weight="bold"); fig.text(.595,0.0833,"increase",ha="left",va="center",fontsize=16,color="#c2185b",weight="bold")
-    fig.text(.5,0.0306,"1 dot = 1 metabolite     star = perturbed enzyme     yellow area = buffering structure",ha="center",va="center",fontsize=15.5,color="#555")
 def up(n):
     for i,(sc,halo,en,star,ann,ln) in enumerate(A):
         y,perm=Y[i]; q=y[n]; on=tg[n]>=t0; g=np.clip(np.abs(q)-.012,0,1)**.6

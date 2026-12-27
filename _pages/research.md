@@ -15,7 +15,7 @@ permalink: /research/
 
 ## Interpreting evolutionary fluctuations: a new theory driven by skewed offspring distributions
 
-{% include research_video.html name="offspring_drift" play="Play" pause="Pause" label="Animation comparing allele-frequency fluctuations when every parent leaves a few offspring and when a few parents leave a huge number" caption="Top: offspring-number distributions (schematic) and example organisms. Bottom: an example simulation (400 individuals, no selection or mutation). Left: every parent leaves a few offspring. Right: a few parents leave a huge number, and the allele frequency jumps." %}
+{% include research_video.html name="offspring_drift" play="Play" pause="Pause" label="Animation comparing allele-frequency fluctuations when every parent leaves a few offspring and when a few parents leave a huge number" %}
 
 In many natural populations, individuals differ greatly in the number of offspring they leave. While most individuals leave few or no offspring, a small fraction can leave an exceptionally large number. In such situations, allele frequencies can fluctuate strongly due to chance—this is known as **genetic drift**.
 
@@ -37,7 +37,7 @@ Such non-classical evolutionary laws are now beginning to be observed in fast-ev
 
 ## 進化の揺らぎを読み解く - 子孫数の偏りが生む新しい揺らぎの理論
 
-{% include research_video.html name="offspring_drift" play="再生" pause="一時停止" label="どの個体も少しずつ子を残す集団と、ごく一部の個体が大量に子を残す集団で、遺伝子頻度の揺らぎを比べたアニメーション" caption="上段：子孫数の分布（模式図）と生き物の例。下段：シミュレーションの一例（400個体、自然選択・突然変異なし）。左：どの個体も少しずつ子を残す集団。右：ごく一部の個体が大量に子を残す集団で、遺伝子頻度が突然大きく跳ぶ。" %}
+{% include research_video.html name="offspring_drift" play="再生" pause="一時停止" label="どの個体も少しずつ子を残す集団と、ごく一部の個体が大量に子を残す集団で、遺伝子頻度の揺らぎを比べたアニメーション" %}
 
 自然界の多くの集団では、子どもの数が個体ごとに大きく異なることが知られています。
 ほとんど子どもを残さない個体が多い一方で、ごく少数の個体が非常に多くの子どもを残す場合があります。こうした状況では、遺伝子の頻度が偶然によって大きく変動しやすくなります（これを遺伝的浮動と呼びます）。
@@ -65,7 +65,7 @@ Such non-classical evolutionary laws are now beginning to be observed in fast-ev
 
 ## Inferring Viral Transmission Pathways from Allele Frequency Time-Series Data
 
-{% include research_video.html name="transmission_inference" play="Play" pause="Pause" label="Animation: allele frequencies in four regions change over time while the transmission network between them is inferred" caption="Synthetic data from a simplified model (not real surveillance data). Left: allele frequencies in four regions. Center: the transmission network inferred from these time series. Right: inferred importation rates compared with the true ones." %}
+{% include research_video.html name="transmission_inference" play="Play" pause="Pause" label="Animation: allele frequencies in four regions change over time while the transmission network between them is inferred" %}
 
 The COVID-19 pandemic has renewed awareness of the importance of interregional transmission, namely how pathogens spread across geographic regions.
 Traditionally, transmission has been inferred from human mobility data and contact histories; however, it has been difficult to capture rare transmission events occurring between socially or geographically distant regions.
@@ -89,7 +89,7 @@ This study opens a new avenue for genome-based time-series analysis and is expec
 
 ## アレル頻度時系列データに基づくウイルス感染経路の推定
 
-{% include research_video.html name="transmission_inference" play="再生" pause="一時停止" label="4地域のアレル頻度の時間変化から、地域間の感染伝播ネットワークが推定されていくアニメーション" caption="簡略化したモデルによる合成データ（実際の感染データではありません）。左：4地域のアレル頻度。中央：その時系列から推定した伝播ネットワーク。右：推定した流入率と正解の比較。" %}
+{% include research_video.html name="transmission_inference" play="再生" pause="一時停止" label="4地域のアレル頻度の時間変化から、地域間の感染伝播ネットワークが推定されていくアニメーション" %}
 
 COVID-19のパンデミックは、病原体がどのように地域を越えて広がっていくのかという「地域間伝播」の重要性を再認識させました。従来は、人の移動データや接触履歴に基づいて伝播を推定してきましたが、社会的・地理的に離れた地域間で起きるような稀な伝播イベントを捉えることは困難でした。
 
@@ -112,7 +112,7 @@ COVID-19のパンデミックは、病原体がどのように地域を越えて
 
 ## Network structure and control responses in chemical reaction networks
 
-{% include research_video.html name="reaction_network" play="Play" pause="Pause" label="Animation: tripling one enzyme activity changes all 28 metabolites in one case and only 3 in the other" caption="Simulation of the E. coli metabolic network below, with illustrative rate constants. One enzyme activity is tripled. Left: every metabolite settles at a new level. Right: the change stays within a buffering structure, and the others return to their original levels." %}
+{% include research_video.html name="reaction_network" play="Play" pause="Pause" label="Animation: tripling one enzyme activity changes all 28 metabolites in one case and only 3 in the other" %}
 
 Inside cells, chemical reactions are connected by sharing the same chemical species (reactants and products), forming large-scale networks such as metabolic pathways.
 
@@ -141,7 +141,7 @@ We also showed that buffering structures govern not only perturbation responses 
 
 ## 化学反応ネットワークのネットワーク構造と制御応答
 
-{% include research_video.html name="reaction_network" play="再生" pause="一時停止" label="酵素活性を3倍にしたとき、28の代謝物すべてが変化する場合と、3つだけが変化する場合を比べたアニメーション" caption="下図の大腸菌代謝ネットワークのシミュレーション（反応速度定数は例示用の値）。酵素を1つ選び、活性を3倍にする。左：すべての代謝物が新しい濃度に落ち着く。右：変化は緩衝構造の中にとどまり、ほかの代謝物はもとの濃度に戻る。" %}
+{% include research_video.html name="reaction_network" play="再生" pause="一時停止" label="酵素活性を3倍にしたとき、28の代謝物すべてが変化する場合と、3つだけが変化する場合を比べたアニメーション" %}
 
 細胞の中では、化学反応どうしが「同じ物質（反応物や生成物）を共有する」ことでつながっていて、代謝経路のような大きなネットワークを作っています。
 
@@ -172,7 +172,7 @@ We also showed that buffering structures govern not only perturbation responses 
 
 ## Information transmission in control networks
 
-{% include research_video.html name="information_transmission" play="Play" pause="Pause" label="Animation: a noisy signal passes through one path or three parallel paths, and transfer entropy is higher with parallel paths" caption="Simulation of stochastic Boolean networks with the same noise at every node. With three parallel paths and a majority rule at the output, more information about the input arrives than with one path." %}
+{% include research_video.html name="information_transmission" play="Play" pause="Pause" label="Animation: a noisy signal passes through one path or three parallel paths, and transfer entropy is higher with parallel paths" %}
 
 Accurate information transmission is a fundamental property shared by biological, social, and technological networks. **Transfer entropy** is a widely used measure that quantifies information flow, but even for small networks it often requires numerical computation, making it difficult to understand *why* information transmission works well.
 
@@ -193,7 +193,7 @@ These results are applicable to understanding and designing real-world networks,
 
 ## 制御ネットワークにおける情報伝達
 
-{% include research_video.html name="information_transmission" play="再生" pause="一時停止" label="ノイズのある信号が1本の経路または3本の並列経路を通るアニメーション。並列経路のほうが移動エントロピーが大きい" caption="確率的ブールネットワークのシミュレーション（ノイズの強さは全ノード共通）。3本の並列経路の多数決で出力を決めると、経路が1本の場合より多くの情報が入力から届く。" %}
+{% include research_video.html name="information_transmission" play="再生" pause="一時停止" label="ノイズのある信号が1本の経路または3本の並列経路を通るアニメーション。並列経路のほうが移動エントロピーが大きい" %}
 
 正確な情報伝達は、生物・社会・技術ネットワークに共通して重要な性質です。情報の流れを定量化する指標である**移動エントロピー（Transfer Entropy）**は、通常は小規模なネットワークであっても数値計算に頼る必要があり、なぜ情報がうまく伝わるのかという仕組みは分かりにくいままでした。
 

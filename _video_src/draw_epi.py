@@ -3,7 +3,7 @@ from matplotlib.patches import FancyArrowPatch
 epi.L=10; epi.NE=800; z=epi.data(3); T=epi.T; C=["#3f7fe0","#d9912b","#2f9e77","#a8479a"]
 F=[None]+[epi.fit(z,t) for t in range(1,T+1)]; off=~np.eye(4,dtype=bool); print("max err by week",[(t,round(abs(F[t]-epi.A)[off].max(),3)) for t in(1,5,10,20,40)])
 SUB=6; fig=fig_(); show=np.argsort(-z.std(1).max(0))[:3]
-fig.text(.215,0.9556,"Observed: allele frequencies",ha="center",va="center",fontsize=22,color="#333",weight="bold"); fig.text(.585,0.9556,"Inferred: who infected whom",ha="center",va="center",fontsize=22,color="#333",weight="bold")
+fig.text(.215,0.9556,"Simulated: allele frequencies",ha="center",va="center",fontsize=22,color="#333",weight="bold"); fig.text(.585,0.9556,"Inferred: who infected whom",ha="center",va="center",fontsize=22,color="#333",weight="bold")
 ax=[]
 for r,al in enumerate(show):
     b=fig.add_axes([.075,.695-r*.265,.29,.215]); clean(b,15); b.set_xlim(0,T); b.set_ylim(0,.84); b.set_yticks([0,.5]); b.set_xticks([0,20,40]); b.set_xticklabels([0,20,40] if r==2 else [])
@@ -26,7 +26,6 @@ for q,(x,t) in enumerate(((.555,"Inferred rate"),(.165,"True rate"))):
     h.set_ylabel("to",fontsize=15,color="#555")
     hm.append(im)
 hm[1].set_data(np.where(off,epi.A,0))
-fig.text(.5,0.0306,"Synthetic data from a simplified model   circle = region   arrow width = importation rate",ha="center",va="center",fontsize=16,color="#555")
 def up(f):
     t=min(f/SUB,T); k=int(t); u=t-k
     for al,ls in ax:

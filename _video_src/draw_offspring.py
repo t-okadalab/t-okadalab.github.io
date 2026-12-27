@@ -23,9 +23,9 @@ if __name__ == "__main__":
     lang, out = sys.argv[1], sys.argv[2]
     TX = dict(
       ja=dict(t=["どの個体も少しずつ子を残す集団","ごく一部の個体が大量に子を残す集団"], d="子の数", ft="裾が重い", y="遺伝子Aの頻度", x="世代",
-              a="1個体の子孫が集団の{}%に", g="1点 = 1個体　色つき：遺伝子A　灰色：遺伝子B"),
+              a="1個体の子孫が集団の{}%に"),
       en=dict(t=["Every parent leaves a few offspring","A few parents leave a huge number"], d="Number of offspring", ft="Fat-tailed", y="Frequency of allele A", x="Generations",
-              a="One parent’s offspring: {}% of the population", g="1 dot = 1 individual   colored: allele A   grey: allele B"))[lang]
+              a="One parent’s offspring: {}% of the population"))[lang]
     plt.rcParams["font.family"] = ["Hiragino Sans"] if lang=="ja" else ["Helvetica Neue"]
     plt.rcParams["axes.unicode_minus"] = False
     COL=["#d9912b","#3f7fe0"]; DARK=["#8a5208","#123f8c"]; GREY="#cfd3d8"; GDK="#5d6670"
@@ -74,8 +74,7 @@ if __name__ == "__main__":
         faint=[b.plot([],[],color=COL[i],lw=1.4,alpha=.28)[0] for _ in bg[i]]
         ln,=b.plot([],[],color=COL[i],lw=3.6,solid_joinstyle="round"); dot,=b.plot([],[],"o",ms=12,color=DARK[i],clip_on=False,zorder=5)
         P.append((sc,ann,faint,ln,dot))
-    fig.text(.5,0.0278,TX["g"],ha="center",va="center",fontsize=16,color="#555")
-    ff=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgba","-s","1280x720","-r",str(FPS),"-i","-","-an","-c:v","libx264","-preset","slow","-crf","20","-pix_fmt","yuv420p","-movflags","+faststart",out],stdin=subprocess.PIPE)
+    ff=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgba","-s","1280x720","-r",str(FPS),"-i","-","-an","-vf","crop=1280:688:0:0","-c:v","libx264","-preset","slow","-crf","20","-pix_fmt","yuv420p","-movflags","+faststart",out],stdin=subprocess.PIPE)
     last=None; buf=None
     for t in sched:
         if t!=last:
@@ -85,7 +84,7 @@ if __name__ == "__main__":
                 if big:
                     if isA: c[nA-k:nA]=DARK[i]
                     else: c[nA:nA+k]=GDK
-                    ann.set_text(TX["a"].format(round(100*k/N))); ann.set_color(DARK[i] if isA else GDK)
+                    ann.set_text(TX["a"].format(round(100*k/N)))
                 elif i==1 and not any(0<t-e<=4 and t<T for e in ev): ann.set_text("")
                 sc.set_color(list(c))
                 x=np.arange(t+1); ln.set_data(x,f[:t+1]); dot.set_data([t],[f[t]])

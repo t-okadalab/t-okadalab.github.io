@@ -1,11 +1,11 @@
 <figure class="research-video" style="max-width:800px;margin:0 auto 1.5rem">
-  <video muted loop playsinline preload="none" width="1280" height="720"
+  <video muted loop playsinline preload="none" width="1280" height="688"
          style="display:block;width:100%;max-width:100%;height:auto"
-         poster="{{ '/assets/videos/' | append: include.name | append: '_poster.jpg' | relative_url }}"
+         poster="{{ '/assets/videos/' | append: include.name | append: '_poster.jpg' | relative_url }}?v={{ site.time | date: '%s' }}"
          aria-label="{{ include.label }}">
-    <source src="{{ '/assets/videos/' | append: include.name | append: '.mp4' | relative_url }}" type="video/mp4">
+    <source src="{{ '/assets/videos/' | append: include.name | append: '.mp4' | relative_url }}?v={{ site.time | date: '%s' }}" type="video/mp4">
   </video>
-  <figcaption>{{ include.caption }} <button type="button" data-play="{{ include.play }}" data-pause="{{ include.pause }}">{{ include.play }}</button></figcaption>
+  <div class="research-video-control"><button type="button" data-play="{{ include.play }}" data-pause="{{ include.pause }}">{{ include.play }}</button></div>
 </figure>
 <script>
   // Plays only while on screen; stays still if the visitor paused it or prefers reduced motion.

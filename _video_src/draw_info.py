@@ -19,13 +19,12 @@ for i,d in enumerate(D):
     pu=a.scatter([0]*len(ed),[0]*len(ed),s=90,c=[COL[i]]*len(ed),zorder=2,linewidths=0); nm=list(pos)
     sc=a.scatter(*zip(*[pos[n] for n in nm]),s=[1200 if n in "XY" else 750 for n in nm],c=GREY,zorder=3,linewidths=0)
     a.text(0,-.8,"Input",ha="center",fontsize=17,color="#333"); a.text(3,-.8,"Output",ha="center",fontsize=17,color="#333")
-    b=fig.add_axes([l,0.3056,w,0.2778]); clean(b,16); b.set_xlim(0,N); b.set_ylim(-.35,3.1); b.set_xticks([]); b.set_yticks([.5,2.2]); b.set_yticklabels(["Output","Input"]) if i==0 else b.set_yticklabels([])
+    b=fig.add_axes([l,0.2700,w,0.3134]); clean(b,16); b.set_xlim(0,N); b.set_ylim(-.35,3.1); b.set_xticks([]); b.set_yticks([.5,2.2]); b.set_yticklabels(["Output","Input"]) if i==0 else b.set_yticklabels([])
     b.spines["left"].set_visible(False); b.set_xlabel("Time",fontsize=17,color="#333")
     li,=b.plot([],[],color="#5d6670",lw=3); lo,=b.plot([],[],color=COL[i],lw=3); er=[b.axvspan(q,q+1,ymin=0,ymax=.45,color="#e9b8b8",lw=0,visible=False,zorder=0) for q in range(N)]
-    c=fig.add_axes([l,0.1361,w,0.0444]); c.set_xlim(0,.25); c.axis("off"); c.barh(0,.25,color="#eef0f2",height=1); br=c.barh(0,0,color=COL[i],height=1)[0]
-    fig.text(l,0.2083,"Transfer entropy",fontsize=16,color="#333",va="center"); tx=fig.text(l+w,0.2083,"",fontsize=17,color=DARK[i],weight="bold",ha="right",va="center")
+    c=fig.add_axes([l,0.0960,w,0.0444]); c.set_xlim(0,.25); c.axis("off"); c.barh(0,.25,color="#eef0f2",height=1); br=c.barh(0,0,color=COL[i],height=1)[0]
+    fig.text(l,0.1700,"Transfer entropy",fontsize=16,color="#333",va="center"); tx=fig.text(l+w,0.1700,"",fontsize=17,color=DARK[i],weight="bold",ha="right",va="center")
     A.append((d,pos,ed,pu,sc,nm,li,lo,er,br,tx))
-fig.text(.5,0.0417,"Every node flips its state at random 12% of the time   pink: output is wrong   output shown without its delay",ha="center",va="center",fontsize=15,color="#555")
 def up(f):
     fin=f>=N*SUB; t=min(f//SUB,N-1); u=1 if fin else (f%SUB)/SUB
     for i,(d,pos,ed,pu,sc,nm,li,lo,er,br,tx) in enumerate(A):
