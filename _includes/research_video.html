@@ -1,5 +1,6 @@
-<figure class="research-video">
+<figure class="research-video" style="max-width:800px;margin:0 auto 1.5rem">
   <video muted loop playsinline preload="none" width="1280" height="720"
+         style="display:block;width:100%;max-width:100%;height:auto"
          poster="{{ '/assets/videos/' | append: include.name | append: '_poster.jpg' | relative_url }}"
          aria-label="{{ include.label }}">
     <source src="{{ '/assets/videos/' | append: include.name | append: '.mp4' | relative_url }}" type="video/mp4">
