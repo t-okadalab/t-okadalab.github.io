@@ -23,10 +23,10 @@ Lecture and study notes.
 
 講義・勉強用ノート。
 
-- [集団遺伝学（Wright-Fisher Model)の数理入門](/assets/notes/WF_notes.pdf)
-- [集団遺伝学（Wright-Fisher Model)の数理入門（短縮版）](/assets/notes/wf_notes_short.pdf)
+- [集団遺伝学の数理](/assets/notes/WF_notes.pdf)
+- [集団遺伝学の数理（短縮版）](/assets/notes/wf_notes_short.pdf)
 - [適応度地形（Fitness landscape）のノート](/assets/notes/fitness_landscape_notes.pdf)
-- [非物理学者のための熱力学・統計力学速習ノート](/assets/notes/thermo_statmech.pdf)
+- [熱力学・統計力学速習ノート](/assets/notes/thermo_statmech.pdf)
 - [化学反応ネットワークの基礎](/assets/notes/crn_notes.pdf)
 - [動的モード分解（Dynamic Mode Decomposition）のノート](/assets/notes/dmd_notes.pdf)
 - [リカレントニューラルネットワーク（RNN）](/assets/notes/rnn_notes.pdf)
