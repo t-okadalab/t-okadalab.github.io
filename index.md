@@ -38,8 +38,8 @@ layout: home
     <div>
       <div class="home-profile-name"><span class="ja-only">岡田　崇　</span>Takashi Okada</div>
       <div class="home-profile-position">
-        <span class="en-only">(Associate Professor, <a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences">Hiroshima Univ.</a> / Visiting Researcher, <a href="https://ithems.riken.jp/en/members/takashi-okada">RIKEN iTHEMS</a>)</span>
-        <span class="ja-only">（<a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences">広島大学</a>・PI・准教授 / 理研iTHEMS・<a href="https://ithems.riken.jp/en/members/takashi-okada">客員研究員</a>）</span>
+        <span class="en-only">(<a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences">Associate Professor, Hiroshima Univ.</a> / <a href="https://ithems.riken.jp/en/members/takashi-okada">Visiting Researcher, RIKEN iTHEMS</a>)</span>
+        <span class="ja-only">（<a href="https://www.hiroshima-u.ac.jp/ilife/program-of-mathematical-life-sciences">広島大学・PI・准教授</a> / <a href="https://ithems.riken.jp/en/members/takashi-okada">理研iTHEMS・客員研究員</a>）</span>
       </div>
     </div>
     <div class="home-profile-links">
