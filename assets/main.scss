@@ -160,6 +160,8 @@ html.ja-mode .en-only { display: none !important; }
 .home-title { font-size: clamp(28px, 3.5vw, 40px); font-weight: 700; line-height: 1.4; letter-spacing: -0.035em; color: #123856; margin: 0; }
 .home-university-mark { width: 84px; height: auto; }
 .home-profile { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 24px; padding: 19px 22px; background: #f1f6fa; border-left: 3px solid #d7b668; border-radius: 0 9px 9px 0; }
+.cv-photo { float: right; width: 130px; margin: 4px 0 16px 24px; img { display: block; width: 100%; height: auto; border-radius: 8px; } }
+.cv-photo ~ hr { clear: both; }
 .home-profile-name { color: #163952; font-size: 23px; font-weight: 600; line-height: 1.5; }
 .home-profile-position { color: #52697d; font-size: 13px; line-height: 1.8; margin-top: 5px; }
 .home-cv-link { flex-shrink: 0; font-size: 13px; padding: 6px 10px; border: 1px solid #c5d4e1; border-radius: 6px; text-decoration: none; }
@@ -189,6 +191,7 @@ html.ja-mode .en-only { display: none !important; }
   .home-affiliation { font-size: 11px; margin-bottom: 10px; }
   .home-title { font-size: 27px; }
   .home-profile { flex-direction: column; align-items: flex-start; padding: 15px 14px; gap: 10px; }
+  .cv-photo { width: 96px; margin: 2px 0 12px 14px; }
   .home-profile-name { font-size: 20px; }
   .home-profile-position { font-size: 12px; }
   .home-cv-link { padding: 5px 7px; }

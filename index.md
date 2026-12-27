@@ -43,7 +43,6 @@ layout: home
       </div>
     </div>
     <div class="home-profile-links">
-      <a class="home-cv-link" href="https://scholar.google.com/citations?hl=en&amp;user=OmVWsEsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar <span aria-hidden="true">↗</span></a>
       <a class="home-cv-link" href="{{ '/cv/' | relative_url }}">CV <span aria-hidden="true">↗</span></a>
     </div>
   </div>

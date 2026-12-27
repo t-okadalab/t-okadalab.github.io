@@ -5,6 +5,8 @@ title_ja: CV
 permalink: /cv/
 ---
 
+<div class="cv-photo"><img src="{{ '/assets/images/to.png' | relative_url }}" alt="Takashi Okada" width="417" height="608"></div>
+
 ## Takashi Okada, PhD
 
 Associate Professor  
@@ -90,6 +92,5 @@ I received my Ph.D. in Physics from Kyoto University (2013), after completing my
 
 ## Publications
 
-See the **Publications** page or  
-[Google Scholar](https://scholar.google.com/citations?user=OmVWsEsAAAAJ&hl=en)
+See the [Publications]({{ '/publications/' | relative_url }}) page.
 
