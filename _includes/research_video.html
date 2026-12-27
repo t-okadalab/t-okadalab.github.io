@@ -1,0 +1,25 @@
+<figure class="research-video">
+  <video muted loop playsinline preload="none" width="1280" height="720"
+         poster="{{ '/assets/videos/' | append: include.name | append: '_poster.jpg' | relative_url }}"
+         aria-label="{{ include.label }}">
+    <source src="{{ '/assets/videos/' | append: include.name | append: '.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>{{ include.caption }} <button type="button" data-play="{{ include.play }}" data-pause="{{ include.pause }}">{{ include.play }}</button></figcaption>
+</figure>
+<script>
+  // Plays only while on screen; stays still if the visitor paused it or prefers reduced motion.
+  (function (fig) {
+    var v = fig.querySelector('video'), b = fig.querySelector('button');
+    var hold = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function label() { b.textContent = v.paused ? b.dataset.play : b.dataset.pause; }
+    function start() { var p = v.play(); if (p) { p.catch(function () {}); } }
+    v.addEventListener('play', label);
+    v.addEventListener('pause', label);
+    b.addEventListener('click', function () { hold = !v.paused; if (hold) { v.pause(); } else { start(); } });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) {
+        if (!e[e.length - 1].isIntersecting) { v.pause(); } else if (!hold) { start(); }
+      }, { threshold: 0.4 }).observe(v);
+    }
+  })(document.currentScript.previousElementSibling);
+</script>
